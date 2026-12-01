@@ -112,23 +112,13 @@ I used [RealFaviconGenerator](https://realfavicongenerator.net/) to generate the
 <a id="getting-started"></a>
 ## 🚀 Getting Started
 
-To run locally:
+Serve the site over HTTP so the browser can load its JavaScript modules. From the project directory, run:
 
 ```bash
-git clone https://github.com/vanjatorp/twinsi-christmas.git
-cd twinsi-christmas
-open index.html
-
-# macOS
-open index.html
-
-# Windows
-start index.html
-
-# Linux
-xdg-open index.html
-
+python3 -m http.server 8000
 ```
+
+Then open <http://localhost:8000> in your browser. Stop the server with `Ctrl+C`.
 <br>
 
 <a id="testing"></a> 
@@ -143,21 +133,23 @@ This project includes a full Playwright test suite to ensure layout, visuals, in
 - **Visuals**: Animated elements like stars, aurora, iceberg, icebear, and snoring effects 
 - **Game**: Canvas rendering and "Play Again" button visibility across engines 
 
-### How to Run Tests Locally Make sure Playwright is installed: 
+### How to Run Tests Locally
+
+Install the Playwright browser once:
 ```bash 
-npm install 
-npx playwright install 
+npx playwright install
 ``` 
-Then run all tests: 
+
+The layout, gift-box, and visual tests use the current live site by default. To run them against your local server, start it as described above, then set `TEST_URL`:
 ```bash 
-npm test 
+TEST_URL=http://127.0.0.1:8000/ npm run test:calendar
+TEST_URL=http://127.0.0.1:8000/ npm run test:gifts
+TEST_URL=http://127.0.0.1:8000/ npm run test:visuals
 ``` 
-Or run individual tests: 
+
+Run all tests (the game test also checks the separately hosted game):
 ```bash 
-npm run test:calendar 
-npm run test:gifts 
-npm run test:visuals 
-npm run test:game 
+npm test
 ``` 
 
 ### Manual Testing 

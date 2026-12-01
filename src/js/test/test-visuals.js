@@ -2,7 +2,7 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-const testURL = 'https://vtwin90.github.io/twinsi-christmas-2025/';
+const testURL = process.env.TEST_URL || 'https://vanjatorp.github.io/twinsi-christmas/';
 const screenshotDir = path.join(__dirname, '../../../screenshots');
 const traceDir = path.join(__dirname, '../../../traces');
 fs.mkdirSync(screenshotDir, { recursive: true });

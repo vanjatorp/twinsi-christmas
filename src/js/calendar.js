@@ -436,7 +436,7 @@ export function createBox(day, now, currentYear, confettiCanvas) {
         break;
 
       case 'christmastilematch-game':
-        const blackwoodIntro = `
+        const tileMatchIntro = `
           <p class="blackwood-game-intro">
             🐾 Twinsi Bear has something with some christmas cheer for you today —  
             A tile match game!
@@ -445,7 +445,7 @@ export function createBox(day, now, currentYear, confettiCanvas) {
 
         content = `
           <div class="gift-box-content blackwood-game-content">
-            ${blackwoodIntro}
+            ${tileMatchIntro}
             <iframe
               src="${gift.embedUrl}"
               title="The Twinsi Christmas Tile Match Game on itch.io"
