@@ -446,14 +446,12 @@ export function createBox(day, now, currentYear, confettiCanvas) {
         content = `
           <div class="gift-box-content blackwood-game-content">
             ${tileMatchIntro}
-            <iframe
-              src="${gift.embedUrl}"
-              title="The Twinsi Christmas Tile Match Game on itch.io"
-              width="1040"
-              height="780"
-              frameborder="0"
-              allowfullscreen>
-            </iframe>
+            <a href="${gift.url}" target="_blank" rel="noopener noreferrer">
+              <img
+                src="${gift.coverUrl}"
+                alt="Twinsi Christmas Tile Match game cover"
+                class="tile-match-cover">
+            </a>
             <p class="blackwood-game-link">
               <a href="${gift.url}" class="calendar-link" target="_blank" rel="noopener noreferrer">🎮 Play on itch.io</a>
             </p>
@@ -479,7 +477,7 @@ export function createBox(day, now, currentYear, confettiCanvas) {
           <p>
             Today, something special is waiting for you —  
             <strong>Hugo: the Blame-Game and the Quiet Truth Within</strong>  
-            is free on <strong>Kindle</strong> from 12:00am PST (Oslo time 21:00) today and until December 28th 11:59 PST.
+            is free on <strong>Kindle!</strong>
           </p>
           <p>
             Hugo is a gentle, thought-provoking fable about blame and responsibility, self-abandonment and belonging, boundaries and accountability, and the quiet journey back to yourself.

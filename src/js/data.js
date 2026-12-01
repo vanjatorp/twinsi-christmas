@@ -68,7 +68,7 @@ export const gifts = [
   {
     type: 'christmastilematch-game',
     url: 'https://theinnerworldstudio.itch.io/twinsi-christmas-tile-match?secret=itw1F1Y1VhGXiy3SjkMzpfFQE7A',
-    embedUrl: 'https://itch.io/embed-upload/20667368?color=131d3b',
+    coverUrl: 'https://img.itch.zone/aW1nLzMyODIxOTkyLnBuZw==/original/U4xfTa.png',
   }, // Dec 22
   { type: 'ottherlyvideo', url: 'https://youtu.be/zLyvomM4IlY' }, // Dec 23
   { type: 'bookgift', url: 'https://www.amazon.com/dp/B0HPP1WPLV/' }, // Dec 24

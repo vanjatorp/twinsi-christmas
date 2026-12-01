@@ -798,6 +798,14 @@ body.low-effects .aurora-layer.secondary {
   line-height: 1.4;
 }
 
+.tile-match-cover {
+  display: block;
+  width: 100%;
+  max-height: 50vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
 .blackwood-game-content iframe {
   display: none;
   width: 100%;
