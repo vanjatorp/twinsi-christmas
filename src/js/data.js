@@ -67,7 +67,7 @@ export const gifts = [
   { type: 'reachout-challenge', text: '' },  // Dec 21
   {
     type: 'christmastilematch-game',
-    url: 'https://theinnerworldstudio.itch.io/twinsi-christmas-tile-match?secret=itw1F1Y1VhGXiy3SjkMzpfFQE7A',
+    url: 'https://theinnerworldstudio.itch.io/twinsi-christmas-tile-match?secret=7lLB4RUQH5et2uRG9ZfvbYcaRow',
     coverUrl: 'https://img.itch.zone/aW1nLzMyODIxOTkyLnBuZw==/original/U4xfTa.png',
   }, // Dec 22
   { type: 'ottherlyvideo', url: 'https://youtu.be/zLyvomM4IlY' }, // Dec 23
