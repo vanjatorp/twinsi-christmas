@@ -477,7 +477,7 @@ export function createBox(day, now, currentYear, confettiCanvas) {
           <p>
             Today, something special is waiting for you —  
             <strong>Hugo: the Blame-Game and the Quiet Truth Within</strong>  
-            is free on <strong>Kindle!</strong> tomorrow (25th) from 09:00!
+            is free on <strong>Kindle</strong> tomorrow (25th) from 09:00!
           </p>
           <p>
             Hugo is a gentle, thought-provoking fable about blame and responsibility, self-abandonment and belonging, boundaries and accountability, and the quiet journey back to yourself.
